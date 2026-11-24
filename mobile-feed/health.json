@@ -1,15 +1,15 @@
 {
   "status": "ok",
-  "generatedAt": "2026-10-30T02:21:21.581349+00:00",
-  "upstreamUpdatedAt": "2026-10-30T00:00:00",
+  "generatedAt": "2026-11-24T06:45:13.978571+00:00",
+  "upstreamUpdatedAt": "2026-11-24T00:00:00",
   "summary": {
     "itemCount": 1076,
-    "eventCount": 2429,
+    "eventCount": 2431,
     "marketCount": 9,
     "next30d": {
-      "subscription": 35,
-      "listing": 8,
-      "unlock": 13
+      "subscription": 32,
+      "listing": 2,
+      "unlock": 15
     }
   },
   "source": "/home/runner/work/offering_reminder/offering_reminder/ipo_git"
