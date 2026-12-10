@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-09T07:02:23.044404+00:00",
+  "generatedAt": "2026-12-10T10:42:58.578073+00:00",
   "serviceKeyConfigured": true,
   "refreshReturnCode": 0,
   "refreshSucceeded": true,
@@ -16,7 +16,7 @@
   },
   "rawReport": {
     "ok": true,
-    "saved_at": "2026-12-09T00:00:00",
+    "saved_at": "2026-12-10T00:00:00",
     "warnings": [
       "KRX listed info refresh returned zero rows"
     ],
@@ -25,6 +25,11 @@
       "ok": false,
       "rows": 0,
       "attempts": [
+        {
+          "basDt": "20261210",
+          "ok": false,
+          "error": "400 Client Error: Bad Request for url: https://apis.data.go.kr/1160100/service/GetKrxListedInfoService/getItemInfo?serviceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&numOfRows=4000&pageNo=1&resultType=json&basDt=20261210"
+        },
         {
           "basDt": "20261209",
           "ok": false,
@@ -59,11 +64,6 @@
           "basDt": "20261203",
           "ok": false,
           "error": "400 Client Error: Bad Request for url: https://apis.data.go.kr/1160100/service/GetKrxListedInfoService/getItemInfo?serviceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&numOfRows=4000&pageNo=1&resultType=json&basDt=20261203"
-        },
-        {
-          "basDt": "20261202",
-          "ok": false,
-          "error": "400 Client Error: Bad Request for url: https://apis.data.go.kr/1160100/service/GetKrxListedInfoService/getItemInfo?serviceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&numOfRows=4000&pageNo=1&resultType=json&basDt=20261202"
         }
       ]
     },
