@@ -1,16 +1,16 @@
 ﻿category,name,ticker,provider,ok,detail,rows,asof
-snapshot,KOSPI,^KS11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2026-12-10 19:26:30.925875
-snapshot,KOSDAQ,^KQ11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2026-12-10 19:26:30.925907
-snapshot,KOSPI,^KS11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSPI&page=1,0,2026-12-10 19:26:32.988795
-snapshot,KOSDAQ,^KQ11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSDAQ&page=1,0,2026-12-10 19:26:34.124223
-snapshot,KOSPI,^KS11,PyKRX,False,'시장',0,2026-12-10 19:26:34.600866
-snapshot,KOSDAQ,^KQ11,PyKRX,False,'시장',0,2026-12-10 19:26:34.601101
-snapshot,KOSPI,^KS11,YahooHTTP,True,OK,5,2026-12-10 19:26:34.668641
-snapshot,KOSDAQ,^KQ11,YahooHTTP,True,OK,5,2026-12-10 19:26:34.717155
-snapshot,USD/KRW,KRW=X,YahooHTTP,True,OK,5,2026-12-10 19:26:34.765368
-snapshot,S&P 500,^GSPC,YahooHTTP,True,OK,5,2026-12-10 19:26:34.816089
-snapshot,NASDAQ,^IXIC,YahooHTTP,True,OK,5,2026-12-10 19:26:34.863607
-snapshot,S&P500 Futures,ES=F,YahooHTTP,True,OK,4,2026-12-10 19:26:34.911989
-snapshot,NASDAQ100 Futures,NQ=F,YahooHTTP,True,OK,4,2026-12-10 19:26:34.958739
-snapshot,WTI,CL=F,YahooHTTP,True,OK,4,2026-12-10 19:26:35.011323
-snapshot,Gold,GC=F,YahooHTTP,True,OK,4,2026-12-10 19:26:35.058627
+snapshot,KOSPI,^KS11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2026-12-11 20:34:48.844219
+snapshot,KOSDAQ,^KQ11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2026-12-11 20:34:48.844237
+snapshot,KOSPI,^KS11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSPI&page=1,0,2026-12-11 20:34:50.519379
+snapshot,KOSDAQ,^KQ11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSDAQ&page=1,0,2026-12-11 20:34:51.857613
+snapshot,KOSPI,^KS11,PyKRX,False,'시장',0,2026-12-11 20:34:53.242155
+snapshot,KOSDAQ,^KQ11,PyKRX,False,'시장',0,2026-12-11 20:34:53.242400
+snapshot,KOSPI,^KS11,YahooHTTP,True,OK,5,2026-12-11 20:34:53.441183
+snapshot,KOSDAQ,^KQ11,YahooHTTP,True,OK,5,2026-12-11 20:34:53.539035
+snapshot,USD/KRW,KRW=X,YahooHTTP,True,OK,5,2026-12-11 20:34:53.641765
+snapshot,S&P 500,^GSPC,YahooHTTP,True,OK,5,2026-12-11 20:34:53.735519
+snapshot,NASDAQ,^IXIC,YahooHTTP,True,OK,5,2026-12-11 20:34:53.832565
+snapshot,S&P500 Futures,ES=F,YahooHTTP,True,OK,5,2026-12-11 20:34:53.942029
+snapshot,NASDAQ100 Futures,NQ=F,YahooHTTP,True,OK,5,2026-12-11 20:34:54.044646
+snapshot,WTI,CL=F,YahooHTTP,True,OK,5,2026-12-11 20:34:54.147541
+snapshot,Gold,GC=F,YahooHTTP,True,OK,5,2026-12-11 20:34:54.247608
