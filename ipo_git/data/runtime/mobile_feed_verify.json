@@ -1,10 +1,10 @@
 {
   "ok": false,
-  "generatedAt": "2026-12-15T16:24:35.278078+00:00",
+  "generatedAt": "2026-12-16T10:12:37.703529+00:00",
   "upstreamUpdatedAt": "2026-12-16T00:00:00",
   "schemaVersion": 3,
   "summary": {
-    "itemCount": 1077,
+    "itemCount": 1078,
     "eventCount": 2441,
     "marketCount": 9,
     "next30d": {
@@ -17,7 +17,7 @@
     "offerPrice": 980,
     "listingDate": 934,
     "subscriptionStart": 30,
-    "underwriters": 331,
+    "underwriters": 332,
     "currentPrice": 773,
     "returnPct": 684,
     "institutionalCompetitionRatio": 120,
@@ -41,7 +41,7 @@
     "subscription_end": 30
   },
   "cacheRows": {
-    "dart_corp_codes": 120288,
+    "dart_corp_codes": 120309,
     "ir_38_live": 1,
     "kind_corp_download_live": 2771,
     "kind_listing_live": 0,
