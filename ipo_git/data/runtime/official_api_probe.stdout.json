@@ -11,7 +11,7 @@
     "krx": {
       "ok": false,
       "scope": "KRX_LISTED_INFO",
-      "error": "400 Client Error: Bad Request for url: https://apis.data.go.kr/1160100/service/GetKrxListedInfoService/getItemInfo?serviceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&numOfRows=1&pageNo=1&resultType=json",
+      "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1160100/service/GetKrxListedInfoService/getItemInfo?serviceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&numOfRows=1&pageNo=1&resultType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f88951ed810>, 'Connection to apis.data.go.kr timed out. (connect timeout=20)'))",
       "baseUrl": "https://apis.data.go.kr/1160100/service/GetKrxListedInfoService",
       "endpoint": "getItemInfo"
     },
@@ -25,25 +25,25 @@
           "url": "http://api.seibro.or.kr/openapi/service/StockSvc/getKDRSecnInfo",
           "keyParam": "ServiceKey",
           "ok": false,
-          "error": "HTTPConnectionPool(host='api.seibro.or.kr', port=80): Max retries exceeded with url: /openapi/service/StockSvc/getKDRSecnInfo?ServiceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&caltotMartTpcd=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.seibro.or.kr', port=80) at 0x7f0d19664f10>, 'Connection to api.seibro.or.kr timed out. (connect timeout=20)'))"
+          "error": "mismatched tag: line 13, column 165"
         },
         {
           "url": "http://api.seibro.or.kr/openapi/service/StockSvc/getKDRSecnInfo",
           "keyParam": "serviceKey",
           "ok": false,
-          "error": "HTTPConnectionPool(host='api.seibro.or.kr', port=80): Max retries exceeded with url: /openapi/service/StockSvc/getKDRSecnInfo?serviceKey=4344393cd8b52efbda50379ba1a98afa85ab94b28f93f998d3de23d8f5700488&caltotMartTpcd=12 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.seibro.or.kr', port=80) at 0x7f0d19667110>, 'Connection to api.seibro.or.kr timed out. (connect timeout=20)'))"
+          "error": "mismatched tag: line 13, column 165"
         },
         {
           "url": "https://api.seibro.or.kr/openapi/service/StockSvc/getKDRSecnInfo",
           "keyParam": "ServiceKey",
           "ok": false,
-          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          "error": "mismatched tag: line 13, column 165"
         },
         {
           "url": "https://api.seibro.or.kr/openapi/service/StockSvc/getKDRSecnInfo",
           "keyParam": "serviceKey",
           "ok": false,
-          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          "error": "mismatched tag: line 13, column 165"
         }
       ]
     }
