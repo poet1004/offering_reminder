@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-25T03:03:32.112207+00:00",
-  "upstreamUpdatedAt": "2026-12-25T00:00:00",
+  "generatedAt": "2026-12-26T02:43:54.027331+00:00",
+  "upstreamUpdatedAt": "2026-12-26T00:00:00",
   "summary": {
     "itemCount": 1081,
     "eventCount": 2447,
     "marketCount": 9,
     "next30d": {
-      "subscription": 12,
+      "subscription": 13,
       "listing": 0,
       "unlock": 4
     }
