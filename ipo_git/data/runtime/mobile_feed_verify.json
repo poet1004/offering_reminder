@@ -1,7 +1,7 @@
 {
   "ok": false,
-  "generatedAt": "2026-12-30T03:05:49.439386+00:00",
-  "upstreamUpdatedAt": "2026-12-30T00:00:00",
+  "generatedAt": "2026-12-31T03:07:33.168067+00:00",
+  "upstreamUpdatedAt": "2026-12-31T00:00:00",
   "schemaVersion": 3,
   "summary": {
     "itemCount": 1082,
@@ -10,7 +10,7 @@
     "next30d": {
       "subscription": 16,
       "listing": 0,
-      "unlock": 2
+      "unlock": 3
     }
   },
   "itemCoverage": {
@@ -41,7 +41,7 @@
     "subscription_end": 30
   },
   "cacheRows": {
-    "dart_corp_codes": 120418,
+    "dart_corp_codes": 120421,
     "ir_38_live": 1,
     "kind_corp_download_live": 2776,
     "kind_listing_live": 0,
