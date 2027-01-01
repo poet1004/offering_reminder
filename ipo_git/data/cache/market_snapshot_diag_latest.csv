@@ -1,14 +1,14 @@
 ﻿category,name,ticker,provider,ok,detail,rows,asof
-snapshot,KOSPI,^KS11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2026-12-31 11:45:30.697476
-snapshot,KOSDAQ,^KQ11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2026-12-31 11:45:30.697498
-snapshot,KOSPI,^KS11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSPI&page=1,0,2026-12-31 11:45:32.271761
-snapshot,KOSDAQ,^KQ11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSDAQ&page=1,0,2026-12-31 11:45:33.475891
-snapshot,KOSPI,^KS11,PyKRX,True,OK,7,2026-12-31 11:45:39.926676
-snapshot,KOSDAQ,^KQ11,PyKRX,True,OK,7,2026-12-31 11:45:40.259922
-snapshot,USD/KRW,KRW=X,YahooHTTP,True,OK,4,2026-12-31 11:45:40.319826
-snapshot,S&P 500,^GSPC,YahooHTTP,True,OK,5,2026-12-31 11:45:40.370784
-snapshot,NASDAQ,^IXIC,YahooHTTP,True,OK,5,2026-12-31 11:45:40.452612
-snapshot,S&P500 Futures,ES=F,YahooHTTP,False,no usable rows,0,2026-12-31 11:45:40.539312
-snapshot,NASDAQ100 Futures,NQ=F,YahooHTTP,False,no usable rows,0,2026-12-31 11:45:40.588508
-snapshot,WTI,CL=F,YahooHTTP,False,no usable rows,0,2026-12-31 11:45:40.640668
-snapshot,Gold,GC=F,YahooHTTP,False,no usable rows,0,2026-12-31 11:45:40.692984
+snapshot,KOSPI,^KS11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2027-01-01 11:45:45.596876
+snapshot,KOSDAQ,^KQ11,KIS,False,KIS 환경변수가 없어 국내지수 실시간 조회를 건너뜀,0,2027-01-01 11:45:45.596901
+snapshot,KOSPI,^KS11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSPI&page=1,0,2027-01-01 11:45:47.422169
+snapshot,KOSDAQ,^KQ11,NaverFinance,False,410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.nhn?code=KOSDAQ&page=1,0,2027-01-01 11:45:48.672607
+snapshot,KOSPI,^KS11,PyKRX,True,OK,6,2027-01-01 11:45:54.976984
+snapshot,KOSDAQ,^KQ11,PyKRX,True,OK,6,2027-01-01 11:45:55.255382
+snapshot,USD/KRW,KRW=X,YahooHTTP,True,OK,4,2027-01-01 11:45:55.342455
+snapshot,S&P 500,^GSPC,YahooHTTP,True,OK,5,2027-01-01 11:45:55.399193
+snapshot,NASDAQ,^IXIC,YahooHTTP,True,OK,5,2027-01-01 11:45:55.454173
+snapshot,S&P500 Futures,ES=F,YahooHTTP,False,no usable rows,0,2027-01-01 11:45:55.508192
+snapshot,NASDAQ100 Futures,NQ=F,YahooHTTP,False,no usable rows,0,2027-01-01 11:45:55.567479
+snapshot,WTI,CL=F,YahooHTTP,False,no usable rows,0,2027-01-01 11:45:55.617378
+snapshot,Gold,GC=F,YahooHTTP,False,no usable rows,0,2027-01-01 11:45:55.669082
